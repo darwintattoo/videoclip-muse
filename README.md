@@ -1,8 +1,9 @@
 # Videoclip Muse
 
-Por **Darwin** ([@darwintattoo](https://github.com/darwintattoo))
+Skill de Codex para crear videoclips con Muse Video 2, sincronización labial y efectos al ritmo de la música.
 
-Una skill de Codex para montar un videoclip vertical con seis versiones del mismo personaje cantando una canción. Cada toma empieza en el mismo punto del audio. Si el montaje cambia de vista en el segundo ocho, entra el segundo ocho de la nueva toma. Así se mantiene la voz continua incluso en el mosaico de 25 caras.
+<details>
+<summary>Instalación y uso</summary>
 
 ## Primer uso
 
@@ -30,3 +31,5 @@ El perfil `pico` localiza la pantalla amarilla del personaje de ejemplo. **Para 
 La [verificación](videoclip-muse/scripts/verificar.py) mide el desfase de la pista en cinco puntos. Para evaluar los labios, reproduce el video con sonido y revisa las sílabas rápidas, las pausas y el cierre.
 
 Guarda tus fotos, música, tomas y credenciales fuera del repositorio. El ejemplo incluye instrucciones, código y parámetros. Los medios y el acceso a servicios los aporta cada usuario.
+
+</details>
