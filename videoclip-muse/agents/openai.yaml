@@ -1,0 +1,4 @@
+interface:
+  display_name: "Videoclip Muse"
+  short_description: "Seis retratos cantando con efectos al ritmo de tu canción"
+  default_prompt: "Usa $videoclip-muse con mis fotos y mi canción para crear un videoclip como el de Pico. Empieza por una toma frontal."

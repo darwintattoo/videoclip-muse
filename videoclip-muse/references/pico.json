@@ -1,0 +1,92 @@
+{
+  "identificador": "PICO",
+  "perfil": "pico",
+  "audio": "../Audio-del-reel/Cancion-del-reel.wav",
+  "tomas": [
+    "Prueba-Muse.mp4",
+    "tomas/02-Muse.mp4",
+    "tomas/03-Muse.mp4",
+    "tomas/04-Muse.mp4",
+    "tomas/05-Muse.mp4",
+    "tomas/06-Muse.mp4"
+  ],
+  "cortes": [
+    [
+      0,
+      "entrada"
+    ],
+    [
+      21,
+      "hud"
+    ],
+    [
+      41,
+      "barrido"
+    ],
+    [
+      61,
+      "tipo"
+    ],
+    [
+      82,
+      "mascara"
+    ],
+    [
+      97,
+      "trama"
+    ],
+    [
+      113,
+      "tintas"
+    ],
+    [
+      123,
+      "detalle"
+    ],
+    [
+      144,
+      "duo"
+    ],
+    [
+      164,
+      "pared"
+    ],
+    [
+      195,
+      "trio"
+    ],
+    [
+      226,
+      "tipo"
+    ],
+    [
+      247,
+      "trama"
+    ],
+    [
+      262,
+      "ascii"
+    ],
+    [
+      277,
+      "espejo"
+    ],
+    [
+      296,
+      "rafaga"
+    ],
+    [
+      314,
+      "cierre"
+    ]
+  ],
+  "barridos": {
+    "21": "h",
+    "41": "h",
+    "97": "v",
+    "123": "v",
+    "144": "h",
+    "247": "v",
+    "277": "h"
+  }
+}
